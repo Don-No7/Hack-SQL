@@ -1,4 +1,5 @@
 --
+- [submission-site-discovery](https://github.com/SeeleAI/submission-site-discovery) - Automated discovery of product submission sites, launch directories, and distribution channels for indie hackers.
 -- File generated with SQLiteStudio v3.2.1 on Sun JUNUARY 1 11:28:28 2022
 --
 -- Text encoding used: System
